@@ -1,0 +1,2 @@
+# Helpful links
+http://blog.luisrei.com/articles/flaskrest.html
