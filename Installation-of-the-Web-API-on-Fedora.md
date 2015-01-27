@@ -1,11 +1,11 @@
-# Installation on Fedora
+# Installation of the Web API on Fedora
 
 Fedora 21 ships with Python 2.7.8, which is sufficient for Django REST Framework.
 
 *Don't* install djangorestframework yet. Create a virtualenv first.
 
-    mkdir tutorial
-    cd tutorial
+    mkdir web-api
+    cd web-api
     virtualenv env
     source env/bin/activate
     pip install django
